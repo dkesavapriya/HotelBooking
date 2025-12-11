@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HotelBookingSystem
 A simple console-based Hotel Booking Management System built using Java and Maven.
 This project demonstrates how hotel rooms are managed, including:
@@ -26,3 +27,6 @@ See all room details (booked or available).
 
 ✔ View All Bookings
 See all customers with their respective rooms.
+=======
+# HotelBookingSystem
+>>>>>>> 89918a9a0df520cbeecd0a6b380a0b733f870803
