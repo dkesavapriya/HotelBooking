@@ -28,5 +28,3 @@ See all room details (booked or available).
 ✔ View All Bookings
 See all customers with their respective rooms.
 =======
-# HotelBookingSystem
->>>>>>> 89918a9a0df520cbeecd0a6b380a0b733f870803
