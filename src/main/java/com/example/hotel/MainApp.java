@@ -1,9 +1,18 @@
 package com.example.hotel;
+import java.sql.Connection;
 
 import java.util.Scanner;
 
 public class MainApp {
     public static void main(String[] args) {
+        // TEST DATABASE CONNECTION
+        Connection conn = DatabaseConnection.getConnection();
+        if (conn != null) {
+            System.out.println("✅ Connected to MySQL successfully!");
+        } else {
+            System.out.println("❌ Connection Failed!");
+        }
+
         Scanner sc = new Scanner(System.in);
         HotelService hotel = new HotelService();
         int choice;
