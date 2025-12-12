@@ -8,7 +8,7 @@ public class DatabaseConnection {
 
     private static final String URL = "jdbc:mysql://localhost:3306/hotel_db";
     private static final String USER = "root";  // your DB username
-    private static final String PASS = "Password"; // your DB password
+    private static final String PASS = "password"; // your DB password
 
     public static Connection getConnection() {
         try {
